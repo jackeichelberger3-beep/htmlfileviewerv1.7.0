@@ -63,6 +63,13 @@
  *  • For a public deployment, change every default key below before publishing.
  *  • The React app keeps the same list in src/lib/studio/keys.js — keep them
  *    in sync if you publish both versions.
+ 1. Nathan - dVA
+ 2. Dean - kok
+ 3. AJ - IBRP-AK22-8SPQ-BFHJ-50YM-396L-AHYA-8LGN
+ 4. James Petermyer - 9ZP0-528Q-LHEW-9LBL-LBYY-8J61-EU32-FVS8
+ 5. Paxton - ng_studio_QBk8yaFeLomZfElX2XLc6oGjMBs54N61
+ 6. Jaaken - ng_studio_eAodIkSV2Qb4xMLJgP61MMEIxywGJLSu
+ 7. jadyen Ramsey -  ng_studio_9ZP0-528Q-LHEW-9LBL-LBYY-8J61-EU32-FVS8
  * ---------------------------------------------------------------------------
  */
 
@@ -70,6 +77,43 @@
 window.HS_KEYS_ENABLED = true;
 
 window.HS_KEYS = [
+    { key: 'ng_studio_dVA9Y3yQy6gRyhHualr1wTeGreKOjoQe',        tier: 'admin', label: 'Full admin access',              enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_KoKVL6ZMyCfsGRvFvT0S3ngAirGdtc4a',        tier: 'admin', label: 'Full admin access',              enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_QBk8yaFeLomZfElX2XLc6oGjMBs54N61',        tier: 'admin', label: 'Full admin access',              enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_eAodIkSV2Qb4xMLJgP61MMEIxywGJLSu',        tier: 'admin', label: 'Full admin access',              enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_IZWzL1VJNO9lAQCZI27s6EfrsR4k4UrK',        tier: 'admin', label: 'Full admin access',              enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_2mszDW52aU8RLYrw2QIxuhpLESQTjGSO',        tier: 'admin', label: 'Full admin access',              enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_bPnJxXKwSU0MsUbNcq59iuUB0EsZDAshVJJAXSMW',        tier: 'admin', label: 'Full admin access',              enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_9ZP0-528Q-LHEW-9LBL-LBYY-8J61-EU32-FVS8',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_K0UV-5QLE-DE3V-4YZD-POP4-0UXJ-K8QY-QJQE',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_UQXK-IQYN-GARM-5VYT-91YS-2POO-U1BS-8A0H',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_JYCI-KYMH-3STK-ICLL-6YMS-UIUA-YFFU-2CQ2',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_IBRP-AK22-8SPQ-BFHJ-50YM-396L-AHYA-8LGN',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_cOmMGyhljIF98u4jHePOml2Sj4HoZAfVZa0yZI2z',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_Y3TEgbdk40puVEkzqABxz94a14FPV8XAKR89QsMr',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_3KhdEqUCKsU3UQCa2MkOnyCmLLPeBB5La4EZdA46',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_oZo3BfETDirLUviqThD6hEg3tvD9yB4gLDr0MH7E',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_fjBdB98QBUna4LOV7Db7f4fh1lyjVYmySvgWnrwp',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_gIbrxIBm6nguenbORekmearzPwcV5CBulrwpfVXP',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_JyrfBb70FLFPyDfsNWwCmuCRyu1hrTNhEX10UAZB',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_y2rsUhxzRMetDNlw0DatAnLDZMfRskYnA9mCbndg',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_WhfV1Qb789nvBl5GO6BBrVyEw6Kn5heBLlMTNa2T',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_gZkWhozkGtg5JrGIYxAw9z51P97pYOYTzsZhly3f',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_9WbuB4RFK1dv9UgMrYNkEItzUXhlA9yRPUDsHpDx',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_pazX3ja0bNHC9tG9T0zko8Cix0FgmJszJSddq1Xx',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_NNVhqopnYFYj0tIyZVSx03DEmYJVIgrT5zV6fnh9',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_VjIA5AfRbC2SETytfoFJNf72C70xBWga6HKfRTVr',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_sx1e5A3QtKNywKbQMFimCgXCKOS2T1Xhlbxpu1QI',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_dKrkfURq8PWsFMnuyxP5g9iuMSdUIrosZslsguiU',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_8RzoBMytX8NT56uFJwBLsHNn7N8nXE1vVe1VhdV0',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' }, 
+  { key: 'ng_studio_GLCYT2okLLLoI3nwa9RioafgJEHnBcsyzrBAjOnL',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' }, 
+  { key: 'ng_studio_8IAKrYpxuzjL6erCwBAfFbNzkqDsuNBr2JjaucCL',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_adt6rAL8r8kSdypBHOFLXDHdowtsaBtGVWXqiwqJ',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_gGPuVNf5hu9J4gCkgaOo3hPg4Tehyvz0MQ30XQ22',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' }, 
+  { key: 'ng_studio_5rUe74cHcoznt0ncjBLW8Mm95hk7Tp8KFegoe56L',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_KDpW5m2kmUgbXq783LeHYZVWabYB1QxJ1zAL6nUH',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
+  { key: 'ng_studio_LhBaH3bYtXf8NaUL4g1hsrIttqG1MYSdEux2eFGZ',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' }, 
+  { key: 'ng_studio_htmlstudio',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
   { key: 'admin',        tier: 'admin', label: 'Full admin access',              enabled: true, blocked: false, blockedReason: '' },
   { key: 'htmlstudio',   tier: 'dev',   label: 'Developer access',               enabled: true, blocked: false, blockedReason: '' },
   { key: 'open-sesame',  tier: 'guest', label: 'Read-only access',               enabled: true, blocked: false, blockedReason: '' },
